@@ -1,0 +1,17 @@
+import { Text, View, StyleSheet } from "react-native";
+
+export default function Search() {
+  return (
+    <View style={styles.container}>
+      <Text>Estamos en Búsqueda</Text>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+});
