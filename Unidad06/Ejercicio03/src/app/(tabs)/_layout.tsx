@@ -33,7 +33,7 @@ export default function TabsLayout() {
             <Tabs.Screen
                 name="profile"
                 options={{
-                    title: "Búsqueda",
+                    title: "Perfil",
                     tabBarIcon: ({ color, size }) => (
                         <MaterialIcons name="person" size={size} color={color as string} />
                     ),
@@ -42,7 +42,7 @@ export default function TabsLayout() {
             <Tabs.Screen
                 name="search"
                 options={{
-                    title: "Perfil",
+                    title: "Búsqueda",
                     tabBarIcon: ({ color, size }) => (
                         <MaterialIcons name="search" size={size} color={color as string} />
                     ),
