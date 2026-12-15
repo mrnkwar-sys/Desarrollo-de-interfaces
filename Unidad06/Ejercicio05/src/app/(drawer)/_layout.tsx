@@ -17,7 +17,11 @@ export default function DrawerLayout() {
           title: "Inicio",
           drawerLabel: "Inicio",
           drawerIcon: ({ color, size }) => (
-            <Ionicons name="home" size={size} color={color} />
+            <Ionicons
+              name="home"
+              size={size}
+              color={typeof color === "number" ? "#333333" : color ?? "#333333"}
+            />
           ),
         }}
       />
@@ -27,7 +31,11 @@ export default function DrawerLayout() {
           title: "Perfil",
           drawerLabel: "Perfil",
           drawerIcon: ({ color, size }) => (
-            <Ionicons name="person" size={size} color={color} />
+            <Ionicons
+              name="person"
+              size={size}
+              color={typeof color === "number" ? "#333333" : color ?? "#333333"}
+            />
           ),
         }}
       />
@@ -37,7 +45,11 @@ export default function DrawerLayout() {
           title: "Ajustes",
           drawerLabel: "Ajustes",
           drawerIcon: ({ color, size }) => (
-            <Ionicons name="settings" size={size} color={color} />
+            <Ionicons
+              name="settings"
+              size={size}
+              color={typeof color === "number" ? "#333333" : color ?? "#333333"}
+            />
           ),
         }}
       />
