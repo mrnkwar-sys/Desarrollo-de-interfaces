@@ -1,5 +1,6 @@
 import React from 'react';
 import { Image, View, Text, StyleSheet, Pressable, ImageSourcePropType } from 'react-native';
+import { BotonPersonalizado } from './BotonPersonalizado';
 
 type Props = {
     name: string
@@ -21,9 +22,7 @@ export function TarjetaProducto({name, price, image, onAddToCart}: Props){
             <Text style={styles.text}>
                 €{price} EUR
             </Text>
-            <Pressable style={styles.button} onPress={onAddToCart}>
-                <Text style={styles.buttonText}>Añadir al carrito</Text>
-            </Pressable>
+            <BotonPersonalizado onAddToCart={onAddToCart}/>
         </View>
     )
 }
