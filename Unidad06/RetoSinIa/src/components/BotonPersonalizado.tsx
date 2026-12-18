@@ -6,11 +6,13 @@ type Props = {
 }
 
 export function BotonPersonalizado({onAddToCart} : Props){
-    <View>
-        <Pressable onPress={onAddToCart} style={styles.button}>
-            <Text style={styles.buttonText}>Add to Cart</Text>
-        </Pressable>
-    </View>
+    return (
+        <View>
+            <Pressable onPress={onAddToCart} style={styles.button}>
+                <Text style={styles.buttonText}>Add to Cart</Text>
+            </Pressable>
+        </View>
+    )
 }
 
 const styles = StyleSheet.create({

@@ -23,30 +23,30 @@ export default function Index() {
         </View>
       </View>
 
-      <Text style={styles.textTitle}>Nuestros Productos</Text>
+      <Text style={styles.textTitle}>Nervión Tech</Text>
       <View style={styles.productsContainer}>
         <TarjetaProducto 
           name={"Bolso Rilakkuma"} 
           price={20.99} 
-          image={require('../../assets/images/image-removebg-preview.png')} 
+          image={require('../../../../assets/images/image-removebg-preview.png')} 
           onAddToCart={handleAddToCart}
         />
         <TarjetaProducto 
           name={"Peluche Rilakkuma"} 
           price={32.99} 
-          image={require('../../assets/images/mintRilakkuma.png')} 
+          image={require('../../../../assets/images/mintRilakkuma.png')} 
           onAddToCart={handleAddToCart} 
         />
         <TarjetaProducto 
           name={"Pudding"} 
           price={120.99} 
-          image={require('../../assets/images/pudding.png')} 
+          image={require('../../../../assets/images/pudding.png')} 
           onAddToCart={handleAddToCart}
         />
         <TarjetaProducto 
           name={"Smiski reflexivo"} 
           price={16.99} 
-          image={require('../../assets/images/◞ ྀི◟ ͜ ✎ ❤︎ igαridoll(8).png')} 
+          image={require('../../../../assets/images/◞ ྀི◟ ͜ ✎ ❤︎ igαridoll(8).png')} 
           onAddToCart={handleAddToCart} 
         />
       </View>

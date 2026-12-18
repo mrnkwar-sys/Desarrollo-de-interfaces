@@ -28,18 +28,6 @@ export function TarjetaProducto({name, price, image, onAddToCart}: Props){
 }
 
 const styles = StyleSheet.create({
-    button: {
-        margin: 5,
-        padding: 10,
-        borderRadius: 15,
-        justifyContent: 'center',
-        backgroundColor: '#dd6f93',
-        boxShadow: '0 4px 6px rgba(0, 0, 0, 0.25)'
-    },
-    buttonText: {
-        fontWeight: 'bold',
-        color: '#fff'
-    },
     container: {
         alignItems: "center",
         justifyContent: "center",
